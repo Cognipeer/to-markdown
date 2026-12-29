@@ -24,7 +24,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "npm run clean && npm run build:ts && npm run build:rollup",
+    "build": "npm run clean && npm run build:ts && npm run build:rollup && npm run build:cts-types",
     "build:ts": "tsc",
     "build:rollup": "rollup -c",
     "clean": "rm -rf dist",
@@ -34,7 +34,8 @@
     "docs:dev": "cd docs && bundle exec jekyll serve",
     "docs:build": "cd docs && bundle exec jekyll build",
     "publish-private": "npm publish",
-    "publish-public": "npm publish --access public"
+    "publish-public": "npm publish --access public",
+    "build:cts-types": "node scripts/emit-cts-types.mjs"
   },
   "keywords": [
     "markdown",
